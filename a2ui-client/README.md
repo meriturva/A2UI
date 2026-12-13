@@ -1,4 +1,4 @@
-# AgUiClient
+# A2UIClient
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
 
@@ -14,9 +14,9 @@ Once the server is running, open your browser and navigate to `http://localhost:
 
 ## Local LLM backend
 
-Start the Llama for Windows local API server and load a model before starting the backend. The backend uses the OpenAI-compatible API at `http://127.0.0.1:9931/v1`; its model identifier and endpoint are configured in `AgUiBackend\appsettings.json`. The default model must be downloaded and available in Llama. Change `LocalLlm:Model` to the exact ID exposed by the local server's `/v1/models` endpoint when using a different model. No OpenCode Zen API key is needed.
+Start the Llama for Windows local API server and load a model before starting the backend. The backend uses the OpenAI-compatible API at `http://127.0.0.1:9931/v1`; its model identifier and endpoint are configured in `A2UIBackend\appsettings.json`. The default model must be downloaded and available in Llama. Change `LocalLlm:Model` to the exact ID exposed by the local server's `/v1/models` endpoint when using a different model. No OpenCode Zen API key is needed.
 
-Run the backend from the `AgUiBackend` directory with `dotnet run`, then start the Angular development server as described above. Keep the Llama server running while using the chat. The backend listens on `http://localhost:5000` by default; if `AGUI_URL` is set to a different address, update the frontend agent URL to match.
+Run the backend from the `A2UIBackend` directory with `dotnet run`, then start the Angular development server as described above. Keep the Llama server running while using the chat. The backend listens on `http://localhost:5000` by default; if `A2UI_URL` is set to a different address, update the frontend agent URL to match.
 
 The simplified A2UI renderer accepts root card children either as component IDs referencing the `components` array or as component objects embedded directly in `children`.
 
